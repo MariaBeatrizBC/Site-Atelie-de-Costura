@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/inicio.css">
+    <!-- Fontes do GoogleFonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="img/AteliêLéia.png">
+    <title>Ateliê Léia Oliveira</title>
+</head>
+
+<body>
+    <header>
+        <!-- Menu de navegação-->
+        <nav class="menu">
+            <a href="index.html"><img src="img/AteliêLéia.png"
+                alt="logo do Ateliê"
+                id="logoAtelie"></a>
+
+            <button class="menu-hamburguer"
+                    aria-label="Abrir menu"
+                    aria-expanded="false"
+                    type="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="menu-links">
+                <a href="#container-intro" class="ativo">INICIO</a>
+                <a href="#container-models">MODELOS</a>
+                <a href="#container-feedbacks">FEEDBACKS</a>
+                <a href="#container-location">ATELIÊ</a>
+                <a href="#container-contact">CONTATO</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Seção da parte inicial de introdução ao site -->
+        <section class="container-intro" id="container-intro">
+            <img src="img/VestidosVerde.png" alt="vestidos Verdes" id="green-dresses">
+            <div class="container-headline">
+                <p id="tailor-made">Moda sob medida</p>
+                <h1>Transformando <strong>tecidos</strong></h1>
+
+                <div class="open-phrase">
+                    <span class="headline">em</span>
+                    <span class="exclusive-word">exclusividade</span>
+                </div>
+
+                <p id="description-headline">Conforto e sofisticação para acompanhar<br> você em seus momentos mais
+                    especiais!</p>
+
+                <!-- Botão para ver modelos -->
+                <a href="#container-contact" id="button-contact">Entre em contato
+                    <div class="arrow"></div>
+                </a>
+            </div>
+        </section> 
+        
+        <!-- Desenho de onda do fundo -->
+        <div class="wave"> 
+            <svg viewBox="0 0 1440 250" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+
+                <path d="M0,110
+                   C250,200 430,140 650,70
+                   C900,-10 1190,-20 1440,35
+                   L1440,250
+                   L0,250 Z" fill="#f9ccdd" />
+            </svg>
+        </div>
+
+        <!-- Seção de fotos de modelos de roupas que o Ateliê produz -->
+        <section class="container-models" id="container-models">
+            <h2>Modelos que produzimos</h2>
+            <p>Todas as peças são produzidas com <Strong>muito amor e atenção aos detalhes</Strong> para que <br>você saia do Ateliê Léia Oliveira <strong>feliz de ter nos escolhido!</strong></p>
+        
+            <div class="container-specialties">
+                <button class="seta-carrossel anterior" aria-label="Fotos anteriores">
+                    &#10094;
+                </button>
+
+                <div class="carrossel"> <!-- Carrossel de fotos -->
+                    <div class="list-photos">
+
+                        <div class="card-clothes">
+                            <img src="img/festa.jpg" alt="Vestido de festa">
+                            <div class="overlay">
+                                <h3>Vestidos de Festa</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/debutante2.jpg" alt="Debutante">
+                            <div class="overlay">
+                                <h3>Debutante</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/noiva.png" alt="Noiva">
+                            <div class="overlay">
+                                <h3>Noiva</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/fantasia.png" alt="Fantasia">
+                            <div class="overlay">
+                                <h3>Fantasias</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/festa2.jpg" alt="Vestido de festa">
+                            <div class="overlay">
+                                <h3>Vestidos de Festa</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/debutante.jpg" alt="Debutante">
+                            <div class="overlay">
+                                <h3>Debutante</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/fantasia2.png" alt="Fantasia">
+                            <div class="overlay">
+                                <h3>Fantasias</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/formatura.png" alt="Formatura">
+                            <div class="overlay">
+                                <h3>Formatura</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/igreja.jpg" alt="Roupa para igreja">
+                            <div class="overlay">
+                                <h3>Vestes Igreja</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/junina.png" alt="Roupa de festa junina">
+                            <div class="overlay">
+                                <h3>Festa Junina</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/formatura2.png" alt="Formatura">
+                            <div class="overlay">
+                                <h3>Formatura</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/festividade2.png" alt="Festividade">
+                            <div class="overlay">
+                                <h3>Festividade</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/festividade.png" alt="Festividade">
+                            <div class="overlay">
+                                <h3>Festividade</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/desfile.png" alt="Desfile Escolar">
+                            <div class="overlay">
+                                <h3>Desfile Escolar</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/junina2.jpg" alt="Roupa de festa junina">
+                            <div class="overlay">
+                                <h3>Festa Junina</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/pijamas soft.png" alt="Pijamas de Soft">
+                            <div class="overlay">
+                                <h3>Pijamas de soft</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/casual2.jpg" alt="Casual">
+                            <div class="overlay">
+                                <h3>Casual</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/fantasia3.jpg" alt="Fantasia">
+                            <div class="overlay">
+                                <h3>Fantasias</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/casual.png" alt="Casual">
+                            <div class="overlay">
+                                <h3>Casual</h3>
+                            </div>
+                        </div>
+
+                        <div class="card-clothes">
+                            <img src="img/pijama.png" alt="Pijamas de Algodão">
+                            <div class="overlay">
+                                <h3>Pijamas</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="seta-carrossel proxima" aria-label="Próximas fotos">
+                        &#10095;
+                </button>
+        </section>
+
+        <!-- Seção de Feedbacks do Google -->
+        <section class="container-feedbacks" id="container-feedbacks">
+            <p id="mini-phrases">Quem escolhe, recomenda</p>
+            <h2>Feedback dos nossos clientes</h2>
+            <p>Agradecemos muito por todo carinho :)</p>
+
+            <div class="feedbacks-img">
+                <div class="google-feedback">
+                    <img src="img/feedback1.png" alt="feedbacks">
+                </div>
+                <div class="google-feedback">
+                    <img src="img/feedback2.png" alt="feedbacks">
+                </div>
+                <div class="google-feedback">
+                    <img src="img/feedback3.png" alt="feedbacks">
+                </div>
+            </div>
+
+            <div class="google-information">
+                <img src="img/Google-Logo.png" alt="Logo Google">
+                <p>Confira nossas <a href="https://www.google.com/search?q=atelie+leia+oliveira&sca_esv=9c80a20fd8ee6bf4&sxsrf=APpeQntI6HSpiC6QwL8Yz-3byAmUWrecvg%3A1792858449285&ei=UdncapX6EJep1sQPuO6moAM&biw=1536&bih=730&oq=ate&gs_lp=Egxnd3Mtd2l6LXNlcnAiA2F0ZSoECAAYJzIEECMYJzIEECMYJzIEECMYJzINEAAYgAQYigUYQxixAzINEAAYgAQYigUYQxixAzINEAAYgAQYigUYQxixAzINEAAYgAQYigUYQxixAzIKEAAYgAQYigUYQzIKEAAYgAQYigUYQzINEAAYgAQYigUYQxixA0jVB1AAWI4CcAB4AJABAJgBvgGgAdIDqgEDMC4zuAEByAEA-AEBmAIDoALMBMICExAuGIAEGIoFGEMYsQMYxwEY0QPCAg4QABiABBiKBRixAxiDAcICCxAuGIAEGMcBGNEDwgILEC4YgAQYsQMYgwHCAhAQLhiABBiKBRhDGMcBGNEDwgINEC4YgAQYigUYQxixA5gDAJIHBTAuMi4xoAfwI7IHBTAuMi4xuAfMBMIHAzMtM8gHL4AIAQ&sclient=gws-wiz-serp#mpd=~14872536693353169864/customers/reviews" target="_blank">avaliações no Google</a></p>
+            </div>
+        </section>
+
+        <!-- Seção de trajetória e localização -->
+        <section class="container-location" id="container-location">
+            <div class="trajectory">
+                <h2>Nossa trajetória</h2>
+                <p>Tudo começou com a produção de peças próprias e de peças para empresas. De repente, criamos o <strong>Ateliê Léia Oliveira,</strong> que desde 2010 vem trazendo para seus clientes uma experiência incrível com vestuários. É <strong>muito mais do que só vestir</strong>: são 16 anos trazendo aos nossos clientes momentos e experiências com nossas peças.</p>
+                <img src="img/itens costura.png" alt="Itens de costura">
+            </div>
+
+            <div class="maps">
+                <h2>Onde fica o Ateliê Léia Oliveira?</h2>
+                <!-- Localização integrada do Google maps -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.887160380188!2d-46.85892232489172!3d-23.536560578816907!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cf01a502b60fc9%3A0xae50e1fa04f56882!2sAteli%C3%AA%20L%C3%A9ia%20Oliveira!5e0!3m2!1spt-BR!2sbr!4v1792806960989!5m2!1spt-BR!2sbr"
+                    width="500" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </section>
+
+        <!-- Seção de contatos -->
+        <section class="container-contact" id="container-contact">
+            <p id="mini-phrases">Vamos conversar?</p>
+            <h2>Entre em contato:</h2>
+            <p>(11) 98370-0754 (Léia Oliveira)</p>
+
+            <div class="button-WhatsApp">
+                <a href="https://wa.me/5511983700754" target="_blank" rel="noopener noreferrer" id="button-WhatsApp">
+                    <span>WhatsApp</span>
+                    <img src="img/Logo WhatsApp.webp" alt="Logo WhatsApp" id="logo-WhatsApp">
+                </a>
+            </div>
+
+            <p>@atelieleiaoliveira</p>
+            <div class="button-Instagram">
+                <a href="https://www.instagram.com/atelieleiaoliveira/" target="_blank" rel="noopener noreferrer" id="button-Instagram">
+                    <span>Instagram</span>
+                    <img src="img/Logo Instagram.webp" alt="Logo WhatsApp" id="logo-Instagram">
+                </a>
+            </div>
+
+            <p>Ateliê Léia Oliveira</p>
+            <div class="button-Facebook">
+                <a href="https://www.facebook.com/AtelieLeiaOliveira/?locale=pt_BR" target="_blank" rel="noopener noreferrer" id="button-Facebook">
+                    <span>Facebook</span>
+                    <img src="img/Logo Facebook.webp" alt="Logo WhatsApp" id="logo-Facebook">
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Ateliê Léia Oliveira © 2026 - Todos os direitos reservados.</p>
+    </footer>
+    <!-- Java Script do site-->
+    <script src="js/inicio.js"></script>
+</body>
+</html>

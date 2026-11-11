@@ -1,0 +1,1459 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+@font-face {
+    font-family: 'Golden Hopes';
+    src: url('../fonts/GoldenHopes_PERSONAL_USE_ONLY.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Avermont House';
+    src: url('../fonts/AvermontHouse_PERSONAL_USE_ONLY.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --rosaPink: #e61869;
+    --rosaClaro: #f9ccdd;
+    --rosaEscuro: #ba1a5a;
+    --rosaTransparente: #f9ccdd41;
+    --branco: #ffffff;
+    --fontRedHat: "Red Hat Display", sans-serif;
+    --fontGoldenHopes: 'Golden Hopes';
+    --fontvermontHouse: 'Avermont House';
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html {
+    width: 100%;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 80px 0px 0px 0px;
+    min-height: 100%;
+    background-color: var(--rosaEscuro);
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img,
+iframe {
+    max-width: 100%;
+}
+
+/* Menu de navegação */
+
+.menu {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    background-color: var(--rosaPink);
+    gap: 80px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.menu-links {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.menu-links > a {
+    position: relative;
+    font-size: 18px;
+    text-decoration: none;
+    color: var(--branco);
+    font-family: var(--fontRedHat);
+    padding: 10px 0;
+}
+
+/* Efeito de linha ao passar o mouse */
+
+.menu-links > a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--branco);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+/* Mostra a linha na opção ativa */
+
+.menu-links > a.ativo::after {
+    transform: scaleX(1);
+}
+
+.menu-links > a:hover {
+    filter: drop-shadow(4px 0px 5px var(--rosaClaro));
+}
+
+.menu-links > a:hover::after,
+.menu-links > a.ativo::after {
+    transform: scaleX(1);
+}
+
+/* Menu Hamburguer para celulares */
+
+.menu-hamburguer {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    z-index: 1002;
+}
+
+.menu-hamburguer span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: var(--branco);
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* Logo */
+
+#logoAtelie {
+    height: 80px;
+    margin: 10px;
+}
+
+/* INICIO */
+
+.container-intro {
+    display: flex;
+    align-items: center;
+    background-color: var(--rosaPink);
+    height: 40vw;
+    scroll-margin-top: 80px;
+}
+
+/* Foto dos vestidos*/
+
+#green-dresses {
+    height: 45vw;
+    margin: 60px 0px 0px 80px;
+    z-index: 3;
+    filter: drop-shadow(5px 10px 12px rgba(0, 0, 0, 0.35));
+    animation: enter-Left 1.2s ease-out forwards;
+}
+
+/* Animação dos vestidos ao entrar na/recarregar página */
+
+@keyframes enter-Left {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Frases de recepção */
+
+.container-headline {
+    color: var(--branco);
+    margin-top: -200px;
+    margin-left: -60px;
+    padding-right: 2vw;
+    animation: enter-Right 1.2s ease-out forwards;
+}
+
+/* Animação das frases ao entrar na/recarregar página */
+
+@keyframes enter-Right {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+#tailor-made {
+    font-family: var(--fontRedHat);
+    font-weight: 300;
+    text-transform: uppercase;
+    font-size: 16px;
+    letter-spacing: 6px;
+    margin: 20px 0px 10px 150px;
+}
+
+h1 {
+    font-family: var(--fontRedHat);
+    font-weight: 400;
+    font-size: 3vw;
+    margin: 0px 0px -40px 150px;
+}
+
+.headline {
+    font-family: var(--fontRedHat);
+    font-weight: 400;
+    font-size: 45px;   
+    margin-left: 160px;
+}
+
+.exclusive-word {
+    position: relative;
+    font-family: var(--fontGoldenHopes);
+    font-size: 8vw;
+    margin-left: 20px;
+    top: 22px;
+    filter: drop-shadow(4px 0px 8px var(--rosaClaro));
+}
+
+#description-headline {
+    font-family: var(--fontRedHat);
+    color: var(--branco);
+    text-align: start;
+    font-size: 25px;
+    margin: 0px 0px -20px 160px;
+}
+
+/* Botão para ir a parte de contato */
+
+#button-contact {
+    display: flex;
+    justify-content: center;
+    width: 250px;
+    padding: 20px;
+    font-size: 20px;
+    margin: 40px 0px 0px 160px;
+    font-weight: 800;
+    color: var(--rosaEscuro);
+    background-color: #ffffff;
+    border: none;
+    font-family: var(--fontRedHat);
+    border-radius: 50px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+#button-contact:hover {
+    transform: scale(1.05);
+}
+
+/* Seta do botão */
+
+.arrow {
+    width: 15px;
+    height: 15px;
+    color: var(--rosaPink);
+    border-right: 4px solid var(--rosaEscuro);
+    border-bottom: 4px solid var(--rosaEscuro);
+    transform: rotate(-45deg);
+    margin: 4px 0px 0px 5px;
+    animation: flutuar 1s normal infinite alternate;
+}
+
+/* Animação da seta */
+
+#button-contact:hover {
+    color: var(--rosaEscuro);
+    box-shadow: 0px 0px 10px var(--rosaClaro);
+
+    .arrow {
+        animation: moveArrow 0.6s ease-in-out infinite;   
+    }
+}
+
+@keyframes moveArrow {
+    0% {
+        transform: translateX(0) rotate(-45deg);
+    }
+
+    50% {
+        transform: translateX(3px) rotate(-45deg);
+    }
+
+    100% {
+        transform: translateX(0px) rotate(-45deg);
+    }
+}
+
+/* Desenho de onda do fundo da página */
+
+.wave {
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: clamp(70px, 15vw, 180px);
+    z-index: 2;
+    padding: 0;
+    overflow: hidden;
+    line-height: 0;
+    margin-top: -11vw;
+}
+
+.wave svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin-bottom: -1px;
+}
+
+/* MODELOS */
+
+.container-models {
+    background-color: var(--rosaClaro);
+    text-align: center;
+    scroll-margin-top: 80px;
+    padding: 40px 18px 20px;
+    position: relative;
+    margin-top: -1px;
+    border-top: none;
+}
+
+.container-models > h2 {
+    color: var(--rosaPink);
+    font-family: var(--fontvermontHouse);
+    font-weight: 500;
+    font-size: 80px;
+    text-shadow: 1px 2px 1px #ffffff;
+    padding-top: 10px;
+    margin: 0px;
+}
+
+.container-models > p {
+    color: var(--rosaEscuro);
+    font-family: var(--fontRedHat);
+    font-size: 25px;
+}
+
+/* Área do carrossel de fotos*/
+
+.container-specialties {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 60px auto;
+    padding: 0 30px;
+    max-width: 1400px;
+}
+
+.carrossel {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.list-photos {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.pagina {
+    flex: 0 0 100%;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+/* Card de cada foto */
+
+.card-clothes {
+    position: relative;
+    min-width: 0;
+    height: 350px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.card-clothes img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Tipo que aparece ao passar o mouse */
+
+.card-clothes .overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(230, 24, 105, 0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+
+.overlay h3 {
+    font-family: var(--fontRedHat);
+    font-size: 25px;
+    font-weight: 600;
+    color: var(--branco);
+    padding: 10px;
+}
+
+.card-clothes:hover .overlay {
+    opacity: 1;
+}
+
+.card-clothes:hover img {
+    transform: scale(1.06);
+}
+
+/* Setas de navegação */
+
+.seta-carrossel {
+    flex-shrink: 0;
+    border: none;
+    background: transparent;
+    color: var(--rosaPink);
+    font-size: 30px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.seta-carrossel:hover {
+    transform: scale(1.2);
+}
+
+/* FEEDBACKS */
+
+.container-feedbacks {
+    background-color: var(--rosaEscuro);
+    scroll-margin-top: 80px;
+    margin: 0px;
+    padding: 40px 3%;
+}
+
+.container-feedbacks > h2 {
+    color: var(--branco);
+    text-align: center;
+    font-size: 40px;
+    font-family: var(--fontRedHat);
+    padding: 20px;
+}
+.container-feedbacks > p {
+    color: var(--branco);
+    text-align: center;
+    font-size: 20px;
+    font-family: var(--fontRedHat);
+}
+
+.feedbacks-img {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 0 30px;
+    box-sizing: border-box;
+}
+
+.google-feedback {
+    flex: 1;
+    min-width: 0;
+}
+
+.google-feedback > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 30px;
+}
+
+.google-feedback > img:hover {
+    transform: scale(1.10);
+    filter: drop-shadow(1px 1px 10px var(--rosaPink));
+}
+
+.google-information {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    z-index: 3;
+    margin-top: 50px;
+    height: 80px;
+}
+
+.google-information > img {
+    height: 60px;
+    margin: 0px 10px 0px 50px;
+    padding: 5px 10px 5px 10px;
+    filter: drop-shadow(1px 2px 0px #ffffff);
+}
+
+.google-information > p {
+    color: var(--branco);
+    font-family: var(--fontRedHat);
+}
+
+.google-information > p > a {
+    color: var(--branco);
+    font-family: var(--fontRedHat);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.google-information > p > a:hover {
+    text-decoration: underline;
+}
+
+/* ATELIE */
+
+.container-location {
+    display: grid;
+    grid-template-columns: 0.8fr 1.5fr;
+    align-items: start;
+    padding: 20px 5%;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: var(--rosaClaro);
+    scroll-margin-top: 80px;
+}
+
+/* Parte da trajetória */
+
+.trajectory {
+    width: 100%;
+    min-width: 0;
+}
+
+.trajectory  > h2 {
+    font-family: var(--fontvermontHouse);
+    text-shadow: 1px 2px 1px #ffffff;
+    font-size: clamp(38px, 4vw, 70px);
+    color: var(--rosaPink);
+    font-weight: 500;
+    margin: 0 0 30px;
+    text-align: left;
+}
+
+.trajectory > p {
+    color: var(--rosaEscuro);
+    font-family: var(--fontRedHat);
+    font-size: clamp(17px, 1.4vw, 23px);
+    margin: 0;
+    line-height: 1.3;
+    text-align: justify;
+}
+
+.trajectory > img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 0px auto;
+    filter: drop-shadow(5px 5px 2px rgba(0, 0, 0, 0.35));
+}
+
+/* Parte da localização */
+
+.maps {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+}
+
+.maps  > h2 {
+    font-size: clamp(38px, 4vw, 70px);
+    text-align: center;
+    margin: 0 0 35px;
+    color: var(--rosaPink);
+    font-family: var(--fontvermontHouse);
+    font-weight: 500;
+    text-shadow: 1px 2px 1px #ffffff;
+}
+
+.maps iframe {
+    display: block;
+    width: 100%;
+    max-width: 50vw;
+    border: 0;
+    border-radius: 15px;
+}
+
+/* CONTATO */
+
+.container-contact {
+    width: 100%;
+    background-color: var(--rosaPink);
+    scroll-margin-top: 80px;
+}
+
+/* Todas as mini frases que aparecem acima dos títulos */
+
+#mini-phrases {
+    color: var(--branco);
+    font-family: var(--fontRedHat);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+    padding-top: 40px;
+    margin: 0;
+}
+
+.container-contact > h2 {
+    font-size: 40px;
+    text-align: center;
+    color: var(--branco);
+    font-family: var(--fontRedHat);
+    font-weight: 500;
+    padding: 12px 0px;
+}
+
+.container-contact > p {
+    color: var(--branco);
+    font-family: var(--fontRedHat);
+    text-align: center;
+    font-size: 20px;
+    padding: 20px;
+    text-decoration: none;
+}
+
+/* Botões das redes sociais */
+
+.button-WhatsApp {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#button-WhatsApp {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background-color: var(--branco);
+    color: var(--rosaPink);
+    padding: 0px 30px;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: var(--fontRedHat);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#logo-WhatsApp {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+#button-WhatsApp:hover {
+    transform: scale(1.05);
+}
+
+.button-Instagram {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#button-Instagram {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--branco);
+    color: var(--rosaPink);
+    padding: 5px 30px;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: var(--fontRedHat);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#logo-Instagram {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+#button-Instagram:hover {
+    transform: scale(1.05);
+}
+
+.button-Facebook {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+#button-Facebook {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--branco);
+    color: var(--rosaPink);
+    padding: 5px 30px;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: var(--fontRedHat);
+    text-decoration: none;
+    transition: 0.3s;
+    margin-bottom: 45px;
+}
+
+#logo-Facebook {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+#button-Facebook:hover {
+    transform: scale(1.05);
+}
+
+/* Rodapé da página */
+footer {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-color: var(--rosaEscuro);
+    height: 100px;
+    margin-top: -40px;
+}
+
+footer > p {
+    color: var(--branco);
+    font-family: var(--fontRedHat);
+    font-size: 16px;
+    margin-top: 30px;
+}
+
+/* Reponsividade: notebooks menores e tablets */
+
+@media (max-width: 1200px) {
+    .menu {
+        padding: 0 18px;
+        gap: 80px;
+    }
+
+    .menu-links {
+        gap: clamp(20px, 4vw, 55px);
+    }
+
+    #green-dresses {
+        height: 43vw;
+        margin-left: 35px;
+    }
+
+    .container-headline {
+        margin-top: -100px;
+        margin-left: -35px;
+    }
+
+    #tailor-made {
+        margin-left: 100px;
+        letter-spacing: 4px;
+    }
+
+    h1 {
+        font-size: clamp(38px, 4vw, 55px);
+        margin-left: 100px;
+    }
+
+    .headline {
+        margin-left: 110px;
+        font-size: clamp(34px, 3.8vw, 45px);
+    }
+
+    .exclusive-word {
+        font-size: clamp(75px, 9vw, 115px);
+    }
+
+    #description-headline {
+        margin-left: 110px;
+        font-size: 18px;
+    }
+
+    #button-contact {
+        margin-left: 110px;
+        font-size: 18px;
+        padding: 15px;
+    }
+
+    .wave {
+        margin-top: -10vw;
+    }
+
+    .container-location {
+        grid-template-columns: 1fr 1.2fr;
+        padding: 45px 4%;
+    }
+
+    .trajectory > h2,
+    .maps > h2 {
+        font-size: clamp(35px, 4vw, 48px);
+    }
+
+    .trajectory > h2 {
+        margin-bottom: 25px;
+    }
+
+    .maps {
+        margin-left: 2vw;
+    }
+
+    .maps > h2 {
+        margin-bottom: 25px;
+    }
+
+    .trajectory > p {
+        font-size: 17px;
+    }
+
+    .maps iframe {
+        width: 100%;
+        max-width: 600px;
+    }
+}
+
+/* Reponsividade: Tablets e celulares maiores */
+@media (max-width: 900px) {
+    body {
+        margin-top: 0;
+    }
+
+    .menu {
+        height: 72px;
+        justify-content: center;
+        padding: 0 16px;
+        overflow: visible;
+    }
+
+    .menu-links {
+        gap: clamp(14px, 3vw, 28px);
+    }
+
+    .menu-links > a {
+        flex: 0 0 auto;
+        font-size: 15px;
+    }
+
+    .menu::-webkit-scrollbar {
+        display: none;
+    }
+
+    #logoAtelie {
+        height: 58px;
+        width: auto;
+        flex: 0 0 auto;
+        margin: 5px 8px 5px 0;
+    }
+
+    .menu-links > a {
+        flex: 0 0 auto;
+        font-size: 15px;
+    }
+
+    .container-intro {
+        min-height: 590px;
+        height: auto;
+        padding: 55px 28px 70px;
+        justify-content: center;
+        gap: 10px;
+        scroll-margin-top: 72px;
+    }
+
+    #green-dresses {
+        width: 43%;
+        height: auto;
+        max-height: 480px;
+        object-fit: contain;
+        margin: 0;
+    }
+
+    .container-headline {
+        min-width: 0;
+        margin: 0;
+    }
+
+    #tailor-made {
+        margin: 0 0 12px 20px;
+        font-size: 13px;
+        letter-spacing: 3px;
+    }
+
+    h1 {
+        font-size: 4vw;
+        line-height: 1.1;
+        margin: 0 0 -20px 20px;
+    }
+
+    .headline {
+        display: inline-block;
+        font-size: 28px;
+        margin-left: 25px;
+    }
+
+    .exclusive-word {
+        display: inline-block;
+        font-size: clamp(55px, 9vw, 85px);
+        margin-left: 8px;
+        top: 14px;
+    }
+
+    #description-headline {
+        margin: 20px 0 0 25px;
+        font-size: 17px;
+        line-height: 1.5;
+    }
+
+    #description-headline br,
+    .container-models > p br {
+        display: none;
+    }
+
+    #button-contact {
+        width: fit-content;
+        max-width: calc(100% - 25px);
+        padding: 14px 22px;
+        margin: 25px 0 0 25px;
+        font-size: 16px;
+    }
+
+    .container-models {
+        padding: 30px 18px 20px;
+        scroll-margin-top: 72px;
+        margin-top: -1px;
+        border-top: none;
+    }
+
+    .container-models > h2 {
+        font-size: clamp(42px, 7vw, 65px);
+        line-height: 1.1;
+    }
+
+    .container-models > p {
+        font-size: 19px;
+        line-height: 1.5;
+    }
+
+    .container-specialties {
+        gap: 12px;
+        margin: 35px auto;
+        padding: 0 5px;
+    }
+
+    .pagina {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .card-clothes {
+        height: 280px;
+    }
+
+    .overlay h3 {
+        font-size: 20px;
+    }
+
+    .container-feedbacks {
+        margin: 0;
+        padding: 25px 14px 30px;
+        scroll-margin-top: 72px;
+    }
+
+    .container-feedbacks > h2 {
+        font-size: clamp(28px, 5vw, 38px);
+    }
+
+    .container-feedbacks > p {
+        font-size: 17px;
+        margin: 18px 0;
+    }
+
+    .feedbacks-img {
+        flex-direction: column;
+    }
+
+    .google-feedback {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .google-feedback > img {
+        display: block;
+        width: min(100%, 300px);
+        border-radius: 20px;
+    }
+
+    .google-information {
+        height: auto;
+        margin: 30px 0px;
+        flex-wrap: wrap;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .google-information > img {
+        height: 45px;
+        margin: 0;
+    }
+
+    .google-information > p {
+        margin: 8px;
+    }
+
+    .container-location {
+        display: flex;
+        flex-direction: column;
+        padding: 30px 5%;
+        width: 100%;
+    }
+
+    .trajectory {
+        width: 100%;
+    }
+
+    .trajectory > h2 {
+        font-size: clamp(38px, 10vw, 50px);
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .trajectory > p {
+        font-size: 17px;
+        line-height: 1.6;
+        text-align: justify;
+    }
+
+    .trajectory > img {
+        width: 100%;
+        max-width: 350px;
+        margin: 25px auto 0;
+    }
+
+    .maps {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .maps > h2 {
+        font-size: clamp(35px, 9vw, 48px);
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .maps iframe {
+        width: 100%;
+        height: 350px;
+        border-radius: 15px;
+    }
+
+    .container-contact {
+        padding: 1px 18px 25px;
+        scroll-margin-top: 72px;
+    }
+
+    .container-contact > h2 {
+        font-size: 34px;
+    }
+
+    .container-contact > p {
+        font-size: 18px;
+    }
+
+    footer {
+        margin-top: 0;
+        height: auto;
+        min-height: 75px;
+        padding: 15px;
+    }
+
+    footer > p {
+        margin: 10px 0;
+        font-size: 14px;
+    }
+}
+
+/* Reponsividade: celulares */
+@media (max-width: 600px) {
+    .menu {
+        height: 65px;
+        padding: 0 20px;
+        justify-content: space-between;
+        overflow: visible;
+    }
+
+    .menu-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 10px 0;
+        background-color: var(--rosaPink);
+        z-index: 1001;
+        white-space: normal;
+    }
+
+    .menu.open .menu-links {
+        display: flex;
+    }
+
+    .menu-links > a {
+        width: 100%;
+        padding: 14px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .menu-links > a::after {
+        display: none;
+    }
+
+    .menu-hamburguer {
+        display: flex;
+        position: relative;
+        right: auto;
+        top: auto;
+        transform: none;
+        flex-shrink: 0;
+    }
+
+    /* Animação do hamburguer */
+
+    .menu.open .menu-hamburguer span:nth-child(1) {
+        transform: translateY(9.5px) rotate(45deg);
+    }
+
+    .menu.open .menu-hamburguer span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu.open .menu-hamburguer span:nth-child(3) {
+        transform: translateY(-9.5px) rotate(-45deg);
+    }
+
+    #logoAtelie {
+        height: 50px;
+        width: auto;
+        margin: 0;
+    }
+
+    .menu-links > a {
+        font-size: 13px;
+        padding: 8px 0;
+    }
+
+    .container-intro {
+        min-height: 0;
+        flex-direction: column;
+        padding: 30px 18px 55px;
+        gap: 0;
+        text-align: center;
+    }
+
+    #green-dresses {
+        width: min(78%, 310px);
+        max-height: 350px;
+        margin: 40px auto 12px;
+    }
+
+    .container-headline {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+    }
+
+    #tailor-made {
+        margin: 0 0 8px;
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: clamp(30px, 8vw, 40px);
+        line-height: 1.15;
+    }
+
+    .open-phrase {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: baseline;
+        gap: 5px;
+    }
+
+    .headline {
+        margin: 0;
+        font-size: 28px;
+    }
+
+    .exclusive-word {
+        margin: 0;
+        top: 10px;
+        font-size: 12vw;
+        line-height: 1.2;
+        margin-left: 6px;
+    }
+
+    #description-headline {
+        margin: 15px auto 0;
+        max-width: 340px;
+        font-size: 16px;
+        text-align: center;
+    }
+
+    #button-contact {
+        margin: 22px auto 0;
+        padding: 13px 20px;
+        font-size: 15px;
+    }
+
+    .wave {
+        margin-top: -50px;
+    }
+
+    .container-models {
+        padding: 30px 14px 20px;
+        margin-top: -1px;
+        border-top: none;
+    }
+
+    .container-models > h2 {
+        font-size: clamp(38px, 10vw, 50px);
+    }
+
+    .container-models > p {
+        font-size: 16px;
+        margin: 14px 0 0;
+    }
+
+    .container-specialties {
+        gap: 5px;
+        margin: 25px auto;
+        padding: 0;
+    }
+
+    .carrossel {
+        width: 100%;
+    }
+
+    .pagina {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .card-clothes {
+        height: 400px;
+    }
+
+    .overlay {
+        opacity: 1 !important;
+        background-color: rgba(230, 24, 106, 0.153) !important;
+    }
+
+    .overlay h3 {
+        font-size: 21px;
+        text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.55);
+    }
+
+    .seta-carrossel {
+        font-size: 21px;
+        padding: 8px 3px;
+    }
+
+    .container-feedbacks {
+        margin: 0;
+        padding: 0px 14px 30px;
+        scroll-margin-top: 60px;
+    }
+
+    .container-feedbacks > h2 {
+        font-size: 27px;
+        line-height: 1.2;
+    }
+
+    .container-feedbacks > p {
+        font-size: 16px;
+        margin: 14px 0;
+    }
+
+    .feedbacks-img {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .google-feedback {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .google-feedback > img {
+        width: min(100%, 330px);
+        border-radius: 14px;
+    }
+
+    .google-information {
+        flex-direction: column;
+        gap: 5px;
+        margin-top: 22px;
+    }
+
+    .google-information > p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .container-location {
+        padding: 15px 18px 30px;
+        scroll-margin-top: 60px;
+    }
+
+    .trajectory > h2,
+    .maps > h2 {
+        font-size: clamp(38px, 10vw, 48px);
+    }
+
+    .trajectory > p {
+        font-size: 16px;
+        line-height: 1.65;
+        text-align: justify;
+    }
+
+    .trajectory > img {
+        width: min(90%, 300px);
+    }
+
+    #mini-phrases {
+        font-size: 11px;
+        letter-spacing: 2px;
+        padding-top: 28px;
+        text-align: center;
+    }
+
+    .container-contact {
+        scroll-margin-top: 50px;
+        padding-bottom: 60px;
+    }
+
+    .container-contact > h2 {
+        font-size: 29px;
+        margin: 12px 0;
+    }
+
+    .container-contact > p {
+        font-size: 16px;
+        overflow-wrap: anywhere;
+    }
+
+    #button-WhatsApp,
+    #button-Instagram,
+    #button-Facebook {
+        min-width: 175px;
+        justify-content: center;
+        padding: 5px 22px;
+        font-size: 17px;
+    }
+
+    #logo-WhatsApp {
+        width: 42px;
+        height: 42px;
+    }
+
+    #logo-Instagram,
+    #logo-Facebook {
+        width: 35px;
+        height: 35px;
+    }
+
+    .button-Facebook {
+        margin-bottom: 25px;
+    }
+
+    footer {
+        min-height: 65px;
+        padding: 12px;
+    }
+
+    footer > p {
+        font-size: 12px;
+        text-align: center;
+    }
+}
+
+/* Reponsividade: celulares mais estreitos */
+@media (max-width: 360px) {
+    .menu {
+        gap: 13px;
+        padding: 0 8px;
+    }
+
+    .menu-links > a {
+        font-size: 12px;
+    }
+
+    #logoAtelie {
+        height: 44px;
+    }
+
+    .exclusive-word {
+        font-size: 50px;
+        top: 10px;
+        margin-left: 5px;
+    }
+
+    .container-specialties {
+        gap: 2px;
+    }
+
+    .seta-carrossel {
+        font-size: 18px;
+    }
+
+    .maps iframe {
+        height: 260px;
+    }
+}
